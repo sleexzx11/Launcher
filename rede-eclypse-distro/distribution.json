@@ -481,6 +481,17 @@
           }
         },
         {
+          "id": "armourersworkshop-forge-1.20.1-3.4.0-beta.3.jar",
+          "name": "armourersworkshop-forge-1.20.1-3.4.0-beta.3.jar",
+          "type": "File",
+          "artifact": {
+            "size": 6527569,
+            "MD5": "d0a199f7ca4a8664ebd543397b0adfd4",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/armourersworkshop-forge-1.20.1-3.4.0-beta.3.jar",
+            "path": "mods/armourersworkshop-forge-1.20.1-3.4.0-beta.3.jar"
+          }
+        },
+        {
           "id": "cosmos-0.1.jar",
           "name": "cosmos-0.1.jar",
           "type": "File",
@@ -507,43 +518,43 @@
           "name": "cutscenes-0.1.jar",
           "type": "File",
           "artifact": {
-            "size": 451930,
-            "MD5": "7decc0ecad6784380377ab133d821e67",
+            "size": 18204793,
+            "MD5": "f0899ef84d3a49873a06a87807a60e80",
             "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/cutscenes-0.1.jar",
             "path": "mods/cutscenes-0.1.jar"
           }
         },
         {
-          "id": "dragonminez-2.1.3-slim.jar",
-          "name": "dragonminez-2.1.3-slim.jar",
+          "id": "dragonminez-2.2.1.jar",
+          "name": "dragonminez-2.2.1.jar",
           "type": "File",
           "artifact": {
-            "size": 70164280,
-            "MD5": "246d41e5c486e5bcd6b0ab2327c09b68",
-            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/dragonminez-2.1.3-slim.jar",
-            "path": "mods/dragonminez-2.1.3-slim.jar"
+            "size": 119634458,
+            "MD5": "1f32b6d6853b878a7b0f8991614599b8",
+            "url": "https://github.com/sleexzx11/Launcher/releases/download/mods-large/dragonminez-2.2.1.jar",
+            "path": "mods/dragonminez-2.2.1.jar"
           }
         },
         {
-          "id": "eclypsecore-1.8.jar",
-          "name": "eclypsecore-1.8.jar",
+          "id": "eclypsecore-1.20.0.jar",
+          "name": "eclypsecore-1.20.0.jar",
           "type": "File",
           "artifact": {
-            "size": 1977520,
-            "MD5": "72b061d599c7b397183924b034fa49c1",
-            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/eclypsecore-1.8.jar",
-            "path": "mods/eclypsecore-1.8.jar"
+            "size": 8929349,
+            "MD5": "15f90b804a4d2e02d27d2343c05d3166",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/eclypsecore-1.20.0.jar",
+            "path": "mods/eclypsecore-1.20.0.jar"
           }
         },
         {
-          "id": "eclypseitems-9.0.0.jar",
-          "name": "eclypseitems-9.0.0.jar",
+          "id": "eclypseitems-10.0.0.jar",
+          "name": "eclypseitems-10.0.0.jar",
           "type": "File",
           "artifact": {
-            "size": 3670951,
-            "MD5": "6fb3b937c2b889166cbdfb8416a84f3c",
-            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/eclypseitems-9.0.0.jar",
-            "path": "mods/eclypseitems-9.0.0.jar"
+            "size": 3691688,
+            "MD5": "abbc634915b148e9f61c8397b8fac647",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/eclypseitems-10.0.0.jar",
+            "path": "mods/eclypseitems-10.0.0.jar"
           }
         },
         {
@@ -558,14 +569,25 @@
           }
         },
         {
-          "id": "vCharge-Mod-1.0.0.jar",
-          "name": "vCharge-Mod-1.0.0.jar",
+          "id": "vBackPack-Mod-1.0.0.jar",
+          "name": "vBackPack-Mod-1.0.0.jar",
           "type": "File",
           "artifact": {
-            "size": 32445,
-            "MD5": "73d88e6a6129ab2d588eb1724ae95968",
-            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/vCharge-Mod-1.0.0.jar",
-            "path": "mods/vCharge-Mod-1.0.0.jar"
+            "size": 66711,
+            "MD5": "48fc0d8f835dfea8640c47e57f0bd8df",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/vBackPack-Mod-1.0.0.jar",
+            "path": "mods/vBackPack-Mod-1.0.0.jar"
+          }
+        },
+        {
+          "id": "vdanomod-1.0.0.jar",
+          "name": "vdanomod-1.0.0.jar",
+          "type": "File",
+          "artifact": {
+            "size": 44562,
+            "MD5": "49dfe08b08fba1cff38f63398e1d8b68",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/vdanomod-1.0.0.jar",
+            "path": "mods/vdanomod-1.0.0.jar"
           }
         },
         {
@@ -580,14 +602,14 @@
           }
         },
         {
-          "id": "vtagsnametag-1.0.0.jar",
-          "name": "vtagsnametag-1.0.0.jar",
+          "id": "vranqueadasmod-1.0.0.jar",
+          "name": "vranqueadasmod-1.0.0.jar",
           "type": "File",
           "artifact": {
-            "size": 48528,
-            "MD5": "7e666e1daf05707365aed45f19bdb979",
-            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/vtagsnametag-1.0.0.jar",
-            "path": "mods/vtagsnametag-1.0.0.jar"
+            "size": 21824585,
+            "MD5": "bf4336f134637a5491348df4d202811a",
+            "url": "https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro/instance/mods/vranqueadasmod-1.0.0.jar",
+            "path": "mods/vranqueadasmod-1.0.0.jar"
           }
         }
       ]

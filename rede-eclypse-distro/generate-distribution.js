@@ -15,6 +15,8 @@ const crypto = require('crypto');
 // Argumentos da linha de comando
 const args = process.argv.slice(2);
 let baseUrl = 'https://raw.githubusercontent.com/sleexzx11/Launcher/main/rede-eclypse-distro';
+const LARGE_MOD_THRESHOLD_BYTES = 95 * 1024 * 1024; // 95 MB (abaixo do limite de 100 MB do GitHub)
+const LARGE_MODS_RELEASE_BASE = 'https://github.com/sleexzx11/Launcher/releases/download/mods-large';
 for (let i = 0; i < args.length; i++) {
     if (args[i] === '--url' && args[i + 1]) {
         baseUrl = args[i + 1].replace(/\/+$/, '');
@@ -208,6 +210,10 @@ for (const modFile of modFiles) {
     const fullPath = path.join(instanceModsDir, modFile);
     const info = getHash(fullPath);
     const rel = `mods/${modFile}`;
+    const isLarge = info.size > LARGE_MOD_THRESHOLD_BYTES;
+    const url = isLarge
+        ? `${LARGE_MODS_RELEASE_BASE}/${encodeURIComponent(modFile)}`
+        : `${baseUrl}/instance/${rel}`;
 
     modules.push({
         id: modFile,
@@ -216,11 +222,13 @@ for (const modFile of modFiles) {
         artifact: {
             size: info.size,
             MD5: info.hash,
-            url: `${baseUrl}/instance/${rel}`,
+            url,
             path: rel
         }
     });
-    console.log(`  + [MOD] ${modFile} (${(info.size / 1024 / 1024).toFixed(2)} MB)`);
+    const tag = isLarge ? '[MOD-RELEASE]' : '[MOD]';
+    const destHint = isLarge ? ' -> GitHub Releases' : '';
+    console.log(`  + ${tag} ${modFile} (${(info.size / 1024 / 1024).toFixed(2)} MB)${destHint}`);
 }
 
 // 4. Montar a estrutura da distribuicao

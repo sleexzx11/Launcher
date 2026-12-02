@@ -17,3 +17,7 @@ Iniciar-Eclypse.cmd
 Iniciar-Eclypse.ps1
 Iniciar*.cmd
 Iniciar*.ps1
+
+# BEGIN LARGE PC MODS (GitHub Releases)
+rede-eclypse-distro/instance/mods/dragonminez-2.2.1.jar
+# END LARGE PC MODS (GitHub Releases)
